@@ -37,6 +37,15 @@
     background: var(--accent); color: #FFFFFF; font-weight: 600; text-decoration: none;
   }
   .download:hover { filter: brightness(1.08); }
+  .downloads { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: 22px 0 0; }
+  .downloads .download { margin: 0; }
+  .needs { color: var(--muted); font-size: .9rem; margin: 8px 0 0; }
+  .credits { columns: 2; column-gap: 32px; }
+  @media (max-width: 720px) { .credits { columns: 1; } }
+  .credits section { break-inside: avoid; margin: 0 0 18px; }
+  .credits h3 { font-size: 1.02rem; margin: 0 0 6px; }
+  .credits p { margin: 0 0 8px; font-size: .95rem; }
+  .cite { color: var(--muted); font-size: .85rem; }
   figure { margin: 40px 0; text-align: center; }
   figure img {
     max-width: 100%; height: auto; border-radius: 6px;
@@ -61,15 +70,19 @@
     <img src="images/icon.png" alt="SpeciesViewer icon: an African Pygmy-goose">
     <h1>SpeciesViewer</h1>
     <p class="motto">Organize species. Explore collections. Bring biodiversity to life.</p>
-    <p><a class="download" href="https://github.com/gilbert-houtekamer/SpeciesViewer/releases/latest">Download for Windows</a></p>
+    <div class="downloads">
+      <a class="download" href="https://github.com/gilbert-houtekamer/SpeciesViewer/releases/latest">Download for Windows</a>
+      <a class="download" href="https://github.com/gilbert-houtekamer/SpeciesViewer/releases/latest">Download for Mac</a>
+    </div>
+    <p class="needs">Windows · Mac with Apple silicon (M1 or later)</p>
     <p class="status">Beta · feedback welcome · <a href="https://github.com/gilbert-houtekamer/SpeciesViewer/releases/latest">sample pictures</a> on the same page</p>
   </header>
 
   <div class="intro">
     <p>SpeciesViewer is a desktop program for nature photographers who think in
     <strong>species</strong>, not in folders. It takes you from a full memory card to a lasting
-    collection: cull and identify your pictures, keep the best of every species in one
-    collection, write up your trips, and — if you want — publish it all as a website.</p>
+    collection: cull your pictures, name the species in them, keep the best picture of
+    every species in one collection, write up your trips, and — if you want — publish it all as a website.</p>
     <p>It works for birds, but just as well for plants, fungi, insects, dragonflies and mammals:
     every picture is tied to a species name, following the scientific classification, in
     English, Dutch or the scientific name.</p>
@@ -85,6 +98,14 @@
   <ul class="features">
     <li><strong>From card to keepers.</strong> Cull a trip of thousands of pictures with colour
       labels and ratings, and name the species in each — RAW, HEIC and JPG.</li>
+    <li><strong>Names the species for you.</strong> An AI looks at your pictures and suggests
+      the species — birds, mammals, insects, plants, fungi — chosen from the species of the
+      country you were in. You check and accept.</li>
+    <li><strong>Judges sharpness.</strong> It finds the animal in the frame, measures how sharp
+      it is, marks pictures that are out of focus, cut off or empty, and suggests the best
+      picture of each encounter.</li>
+    <li><strong>On your own computer.</strong> The AI is an optional download and works without
+      internet; your pictures are never sent anywhere.</li>
     <li><strong>On the map.</strong> Place every picture from a GPS track, from the position the
       camera recorded, or by hand.</li>
     <li><strong>One collection that lasts.</strong> The best pictures of every species you have
@@ -114,6 +135,62 @@
 
   <p>See a website made with SpeciesViewer:
     <a href="https://houtekamer.com/nature/intro-en.html">Gilbert's nature photographs</a>.</p>
+
+  <h2>Built on the work of scientists</h2>
+  <p>SpeciesViewer stands on knowledge shared by universities, museums, research institutes
+    and thousands of volunteers. AI makes a lot possible, but the knowledge comes from them.</p>
+  <div class="credits">
+    <section>
+      <h3>Recognising species</h3>
+      <p><strong>BioCLIP 2</strong> (Imageomics Institute, MIT licence) — what the animal or
+        plant is, trained on pictures of close to a million species. Names and taxonomy from
+        <strong>TreeOfLife-200M</strong> (CC0), English names from the
+        <a href="https://doi.org/10.15468/39omei">GBIF Backbone Taxonomy</a> (CC BY 4.0).</p>
+      <p><strong>MegaDetector v5a</strong> (Microsoft AI for Good Lab, MIT licence) — where
+        the animal is in the picture.</p>
+      <p class="cite">Gu, J. et al. (2025), <em>BioCLIP 2: Emergent Properties from Scaling
+        Hierarchical Contrastive Learning</em>, NeurIPS 2025, arXiv:2505.23883.
+        Beery, S., Morris, D. &amp; Yang, S. (2019), <em>Efficient Pipeline for Camera Trap
+        Image Review</em>, arXiv:1907.06772.</p>
+    </section>
+    <section>
+      <h3>Which species live where</h3>
+      <p><a href="https://ebird.org">eBird</a> (Cornell Lab of Ornithology) — the birds of
+        each country. <a href="https://www.inaturalist.org">iNaturalist</a> — all other
+        groups, from observations its community shares.</p>
+    </section>
+    <section>
+      <h3>Names and classification</h3>
+      <p><a href="https://www.gbif.org">GBIF</a>, the Global Biodiversity Information Facility.
+        <a href="https://www.avilist.org">AviList</a> Global Avian Checklist and the
+        <a href="https://www.mammaldiversity.org">Mammal Diversity Database</a> of the American
+        Society of Mammalogists (both CC BY 4.0). Dutch bird names from the
+        <a href="https://www.worldbirdnames.org">IOC World Bird List</a> (Gill, Donsker &amp;
+        Rasmussen, eds). Also Avibase and the Netherlands Biodiversity API.</p>
+    </section>
+    <section>
+      <h3>Maps</h3>
+      <p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors
+        (ODbL) for maps and place names; <a href="https://opentopomap.org">OpenTopoMap</a>
+        (CC-BY-SA); <a href="https://leafletjs.com">Leaflet</a> for the maps on the websites.</p>
+    </section>
+    <section>
+      <h3>Software</h3>
+      <p><a href="https://exiftool.org">ExifTool</a> by Phil Harvey for all picture metadata;
+        Qt and PyQt6, LibRaw, OpenCV, ONNX Runtime, libheif and many other open-source
+        libraries.</p>
+    </section>
+  </div>
+  <p>The full list, with every licence:
+    <a href="https://github.com/gilbert-houtekamer/SpeciesViewer/blob/main/NOTICE.md">third-party
+    notices</a>.</p>
+
+  <figure>
+    <img src="images/ai-day.jpg" width="1600" height="782" loading="lazy"
+         alt="The AI on one day in Madagascar: a summary of what could go and the species it named, beside the pictures with the AI's name on each">
+    <figcaption>The AI on one day in Madagascar: 259 pictures, 32 that could go, and a name for
+      every pose. Nothing changes until you press Accept.</figcaption>
+  </figure>
 
   <h2>Free and open</h2>
   <p>SpeciesViewer is free software under the

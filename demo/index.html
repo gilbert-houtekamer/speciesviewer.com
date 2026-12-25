@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpeciesViewer demo</title>
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bg:#F4EDE1; --card:#FBF7F0; --ink:#2E2A24; --muted:#6B6257; --accent:#B4532A; --line:#DCCFBA; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#23201C; --card:#2E2924; --ink:#EEE6D8; --muted:#B3A795; --accent:#E58A55; --line:#4A4239; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:48px 16px 64px; }
+  header { text-align:center; margin-bottom:36px; }
+  header img { width:112px; height:112px; }
+  h1 { font-size:2.6rem; margin:12px 0 4px; letter-spacing:-0.01em; }
+  .motto { color:var(--muted); font-size:1.15rem; margin:0; }
+  .intro { max-width:680px; margin:0 auto 32px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+  @media (max-width:720px) { .two { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .card img { width:100%; height:auto; display:block; }
+  .card div { padding:14px 18px 18px; }
+  .card h2 { font-size:1.25rem; margin:0 0 2px; }
+  .kind { color:var(--muted); font-size:.9rem; margin:0 0 8px; }
+  .card p { margin:0; font-size:.95rem; }
+  h2.languages { font-size:1.4rem; margin:48px 0 12px; }
+  table { width:100%; border-collapse:collapse; }
+  td { padding:10px 8px; border-bottom:1px solid var(--line); }
+  td:first-child { font-weight:600; }
+  a { color:var(--accent); }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.9rem; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="SpeciesViewer icon: an African Pygmy-goose">
+    <h1>SpeciesViewer demo</h1>
+    <p class="motto">Two small nature websites, made by SpeciesViewer, in seven languages.</p>
+  </header>
+  <p class="intro">A trip and an album of three days each, published straight from the pictures.
+  SpeciesViewer wrote every page: a story per day, a slide show of the day's pictures,
+  and a page for every species, sorted from kingdom down to species.
+  The pictures are the same in every language; the texts and species names follow the language.</p>
+  <div class="two">
+    <section class="card"><a href="en/trips/kenya/intro-en.html"><img src="en/trips/kenya/picture_kenya.jpg" alt=""></a><div><h2>Kenya, November 2025</h2><p class="kind">A trip: the pictures of one journey</p><p>Three days in southern Kenya: gardens in the green highlands near Nairobi, then the dry plains of Amboseli National Park at the foot of Kilimanjaro.</p></div></section>
+    <section class="card"><a href="en/trips/extremadura/intro-en.html"><img src="en/trips/extremadura/picture_extremadura.jpg" alt=""></a><div><h2>Spring in Extremadura</h2><p class="kind">An album: pictures from the collection, chosen by date</p><p>Three days in April in Extremadura, western Spain: the plains around Cáceres, farmland and a reservoir near Alcollarín, and the cliffs and oak woods of Monfragüe National Park.</p></div></section>
+  </div>
+  <h2 class="languages">Choose a language</h2>
+  <table>
+    <tr><td>English</td><td><a href="en/nature/tripindex-en.html">Trips</a></td><td><a href="en/trips/kenya/intro-en.html">Kenya, November 2025</a></td><td><a href="en/trips/extremadura/intro-en.html">Spring in Extremadura</a></td></tr>
+    <tr><td>Nederlands</td><td><a href="nl/nature/tripindex-nl.html">Trips</a></td><td><a href="nl/trips/kenya/intro-nl.html">Kenia, november 2025</a></td><td><a href="nl/trips/extremadura/intro-nl.html">Lente in Extremadura</a></td></tr>
+    <tr><td>Deutsch</td><td><a href="de/nature/tripindex-de.html">Reisen</a></td><td><a href="de/trips/kenya/intro-de.html">Kenia, November 2025</a></td><td><a href="de/trips/extremadura/intro-de.html">Frühling in Extremadura</a></td></tr>
+    <tr><td>Français</td><td><a href="fr/nature/tripindex-fr.html">Voyages</a></td><td><a href="fr/trips/kenya/intro-fr.html">Kenya, novembre 2025</a></td><td><a href="fr/trips/extremadura/intro-fr.html">Le printemps en Estrémadure</a></td></tr>
+    <tr><td>Español</td><td><a href="es/nature/tripindex-es.html">Viajes</a></td><td><a href="es/trips/kenya/intro-es.html">Kenia, noviembre de 2025</a></td><td><a href="es/trips/extremadura/intro-es.html">Primavera en Extremadura</a></td></tr>
+    <tr><td>Italiano</td><td><a href="it/nature/tripindex-it.html">Viaggi</a></td><td><a href="it/trips/kenya/intro-it.html">Kenya, novembre 2025</a></td><td><a href="it/trips/extremadura/intro-it.html">Primavera in Estremadura</a></td></tr>
+    <tr><td>Português</td><td><a href="pt/nature/tripindex-pt.html">Viagens</a></td><td><a href="pt/trips/kenya/intro-pt.html">Quênia, novembro de 2025</a></td><td><a href="pt/trips/extremadura/intro-pt.html">Primavera na Extremadura</a></td></tr>
+  </table>
+  <footer><a href="https://speciesviewer.com/">speciesviewer.com</a></footer>
+</main>
+</body>
+</html>

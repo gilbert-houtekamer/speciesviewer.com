@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>Blog Monfragüe</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-win8.css">
+<link rel="stylesheet" href="../../../../pt/trips/extremadura/includes web/animals.css">
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<head>
+  <style>
+      #grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+          grid-gap: 5px;
+      }
+      #grid > div {
+          font-size: 14px;
+          padding: 5px;
+          color: #ffffff;
+          background: #6d8764;
+          text-align: center;
+          line-height: 1.2;
+      }
+      /* cdreadcrumb based on 3School */
+      ul.breadcrumb {
+        padding: 0px 16px;
+        list-style: none;
+        background-color: #eee;
+        margin: 0
+      }
+      ul.breadcrumb li {
+        display: inline;
+        font-size: 13px;
+        font-style: italic;
+      }
+      ul.breadcrumb li+li:before {
+        padding: 8px;
+        color: black;
+        content: "/\00a0";
+      }
+      ul.breadcrumb li a {
+        color: #6d8764;
+        text-decoration: none;
+      }
+      ul.breadcrumb li a:hover {
+        color: #01447e;
+        text-decoration: underline;
+      }
+
+      img {
+          vertical-align: middle;
+      }
+      /* W3Schools example, slightly adopted for viewer
+      /* Position the image container (needed to position the left and right arrows) */
+      .container {
+          position: relative;
+      }
+
+      /* Hide the images by default */
+      .mySlides {
+          display: none;
+      }
+
+      /* Add a pointer when hovering over the thumbnail images */
+      .cursor {
+          cursor: pointer;
+      }
+
+      /* Next & previous buttons */
+      .prev,
+      .next {
+          cursor: pointer;
+          position: absolute;
+          top: 40%;
+          width: auto;
+          padding: 16px;
+          margin-top: -50px;
+          color: white;
+          font-weight: bold;
+          font-size: 20px;
+          border-radius: 0 3px 3px 0;
+          user-select: none;
+          -webkit-user-select: none;
+      }
+
+      /* Position the "next button" to the right */
+      .next {
+          right: 0;
+          border-radius: 3px 0 0 3px;
+      }
+
+      /* On hover, add a olive green background color with a little bit see-through */
+      .prev:hover,
+      .next:hover {
+          background-color: #6d8764  /* rgba(128, 128, 0, 0.8); */
+      }
+
+      /* Number text (1/3 etc) */
+      .numbertext {
+          color: #f2f2f2;
+          font-size: 12px;
+          padding: 8px 12px;
+          position: absolute;
+          top: 0;
+          }
+
+      /* Container for image text */
+      .caption-container {
+          text-align: center;
+          background-color: #FFFFFF;
+          padding: 2px 16px;
+          color: black;
+      }
+
+      .row:after {
+          content: "";
+          display: table;
+          clear: both;
+      }
+
+      /* Six (should be 25.0) columns side by side */
+      .column {
+          float: left;
+          width: 25.0%;
+      }
+
+      /* Add a transparency effect for thumnbail images */
+      .demo {
+          opacity: 0.7;
+      }
+
+      .active,
+      .demo:hover {
+          opacity: 1;
+        }
+  </style>
+</head>
+
+<body>
+
+<!-- Start Content -->
+<div id="home" class="w3-content" style="max-width:1564px">
+
+<!-- Image in Display Container -->
+<div class="w3-display-container">
+	<img src="../../../../pt/trips/extremadura/banner_extremadura.jpg" alt="banner" style="width:100%">
+	<div class="w3-display-bottomleft w3-padding w3-opacity w3-hide-small w3-text-white">
+		<h2>Monfragüe</h2>
+	</div>
+</div>
+
+<!-- Navigation (Stays on Top) -->
+<div class="w3-bar w3-win8-olive">
+<a href="../../../../index.html" class="w3-bar-item w3-button">Home</a>
+<a href="../../../../pt/trips/extremadura/intro-en.html" class="w3-bar-item w3-button">Biota: what is it?</a>
+<a href="../../../../pt/trips/extremadura/biota/animalia/animalia-en.html" class="w3-bar-item w3-button">Animals</a>
+
+
+<a href="../../../../pt/trips/extremadura/biota/animalia/chordata/aves/aves-en.html" class="w3-bar-item w3-button">Birds</a>
+
+<a href="../../../../pt/trips/extremadura/biotablog/Blog Pictures 2026-04-10--biota-0-slider-pt.html" class="w3-bar-item w3-button w3-right">PT</a>
+<a href="../../../../pt/trips/extremadura/biotablog/Blog Pictures 2026-04-10--biota-0-slider-en.html" class="w3-bar-item w3-button w3-right">EN</a>
+</div>
+
+   <ul class="breadcrumb">
+      <li><a href="../../../../pt/nature/intro-en.html">Nature</a></li>
+      <li><a href="../../../../pt/nature/tripindex-en.html">Trips</a></li>
+      <li><a href="../../../../pt/trips/extremadura/biotablog/blog index-en.html">Blog Index</a></li>
+      <li><a href="../../../../pt/trips/extremadura/biotablog/Blog Pictures 2026-04-10--biota-0-en.html">Blog -biota-0 - Monfragüe</a></li>
+      <li>Slider</li>
+   </ul>
+
+
+<div class="w3-row">
+  <div class="w3-col" style="width:85%">
+    <div class="w3-container">
+      <div class="content">
+        <p>Early morning at the rock faces of Monfragüe National Park, where large birds of prey nest on the ledges, then the oak woods and villages around the park.</p>
+      </div>		
+    </div>
+
+    <div class="container">
+        <div class="mySlides w3-win8-olive">
+            <div class="numbertext">1 / 4</div>
+            <img src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4102565_DxO.jpg" style="padding:8px;width:100%">
+        </div>
+        <div class="mySlides w3-win8-olive">
+            <div class="numbertext">2 / 4</div>
+            <img src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4102608_DxO.jpg" style="padding:8px;width:100%">
+        </div>
+        <div class="mySlides w3-win8-olive">
+            <div class="numbertext">3 / 4</div>
+            <img src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4102728_DxO.jpg" style="padding:8px;width:100%">
+        </div>
+        <div class="mySlides w3-win8-olive">
+            <div class="numbertext">4 / 4</div>
+            <img src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4103169_DxO.jpg" style="padding:8px;width:100%">
+        </div>
+
+      <a class="prev" onclick="plusSlides(-1)">❮</a>
+      <a class="next" onclick="plusSlides(1)">❯</a>
+
+      <div class="caption-container">
+        <p id="caption"></p>
+      </div>
+
+      <div class="row  w3-win8-olive">
+        <div class="column">
+            <img class="demo cursor" src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4102565_DxO-small.jpg" style="width:100%"
+                 onclick="currentSlide(1)" alt="<h3><a href=&quot;../../../../pt/trips/extremadura/biota/animalia/chordata/aves/accipitriformes/accipitridae/gyps fulvus/gyps fulvus-en.html&quot;>Gyps&nbsp;fulvus</a> / Griffon&nbsp;vulture / Grifo&#8209;eurasiático</h3>OM-1 Mark II with OLYMPUS M.150-400mm F4.5, 1/2000 sec at F4.5, ISO 1250, distance 72.8&nbsp;m">
+        </div>
+        <div class="column">
+            <img class="demo cursor" src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4102608_DxO-small.jpg" style="width:100%"
+                 onclick="currentSlide(2)" alt="<h3><a href=&quot;../../../../pt/trips/extremadura/biota/animalia/chordata/aves/passeriformes/muscicapidae/monticola solitarius/monticola solitarius-en.html&quot;>Monticola&nbsp;solitarius</a> / Blue&nbsp;rock&nbsp;thrush / Melro&#8209;azul</h3>OM-1 Mark II with OLYMPUS M.150-400mm F4.5 TC, 1/2000 sec at F5.6, ISO 5000, distance 26.0&nbsp;m">
+        </div>
+        <div class="column">
+            <img class="demo cursor" src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4102728_DxO-small.jpg" style="width:100%"
+                 onclick="currentSlide(3)" alt="<h3><a href=&quot;../../../../pt/trips/extremadura/biota/animalia/chordata/aves/passeriformes/emberizidae/emberiza cia/emberiza cia-en.html&quot;>Emberiza&nbsp;cia</a> / Rock&nbsp;bunting / Cia&#8209;ocidental</h3>OM-1 Mark II with OLYMPUS M.150-400mm F4.5 TC, 1/2000 sec at F5.6, ISO 3200, distance 24.5&nbsp;m">
+        </div>
+        <div class="column">
+            <img class="demo cursor" src="Blog Pictures 2026-04-10--biota-0/2026 Extremadura-N4103169_DxO-small.jpg" style="width:100%"
+                 onclick="currentSlide(4)" alt="<h3><a href=&quot;../../../../pt/trips/extremadura/biota/animalia/chordata/aves/piciformes/picidae/dryobates minor/dryobates minor-en.html&quot;>Dryobates&nbsp;minor</a> / Lesser&nbsp;spotted&nbsp;woodpecker / Pica&#8209;pau&#8209;galego</h3>OM-1 Mark II with OLYMPUS M.150-400mm F4.5, 1/400 sec at F4.5, ISO 250, distance 12.9&nbsp;m">
+        </div>
+
+      </div>
+    </div>
+    <div style="text-align: center;"><p>Click on one of the small photos to view a photo, or browse through the photos using the white buttons on the left and right of the large photo.</p></div>
+    <div style="text-align: center;"><p><a href="Blog Pictures 2026-04-09--biota-0-slider-en.html">Previous Blog</a></p></div>
+  </div>
+
+  <div class="w3-col" style="width:15%">
+    <h4>Links</h4>
+    <div class="content">
+        <ul class="w3-ul w3-hoverable">
+          <li class="first"><a href="../../../../pt/trips/extremadura/biotablog/blog index-en.html">Blogs</a></li>
+          <li><a href="../../../../pt/nature/tripindex-en.html">Trips</a></li>
+          <li><a href="../../../../pt/trips/extremadura/summaries/all biota species-en.html">Trip species</a></li>
+          <li><a href="../../../../pt/trips/extremadura/intro-en.html">What is Biota</a></li>
+          <li><a href="../../../../pt/trips/extremadura/biota/animalia/chordata/aves/aves-en.html">Birds</a></li>
+
+
+
+        </ul>
+    </div>  
+  </div>
+<!-- End Content -->
+</div>
+<script>
+  function getQueryParam(param) {
+    let urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(param);
+  }
+  
+  let slideIndex = parseInt(getQueryParam('slide')) || 1
+  showSlides(slideIndex);
+  
+  function plusSlides(n) {
+    showSlides(slideIndex += n);
+  }
+  
+  function currentSlide(n) {
+    showSlides(slideIndex = n);
+  }
+  
+  function showSlides(n) {
+    let i;
+    let slides = document.getElementsByClassName("mySlides");
+    let dots = document.getElementsByClassName("demo");
+    let captionText = document.getElementById("caption");
+    if (n > slides.length) {slideIndex = 1}
+    if (n < 1) {slideIndex = slides.length}
+    for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+    }
+    for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+    }
+    slides[slideIndex-1].style.display = "block";
+    dots[slideIndex-1].className += " active";
+    captionText.innerHTML = dots[slideIndex-1].alt;
+  }
+  
+</script>
+</body>
+</html> 
